@@ -1,5 +1,5 @@
 ---
-title: "How to Use Claude Code Projects: Run Tasks in Parallel"
+title: "Claude Code Projects: How to Get Started (Beginner's Guide)"
 description: "Set up a Claude Code project with a coordinator that splits your work into parallel threads and keeps going when your laptop is closed."
 pubDate: "2026-12-25"
 draft: false
